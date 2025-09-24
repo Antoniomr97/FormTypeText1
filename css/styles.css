@@ -1,0 +1,92 @@
+/* Fondo del video */
+.video-fondo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+}
+
+/* Contenedor principal del examen */
+.fondoExamen {
+  background-color: rgba(255, 255, 255, 1); /* Más translúcido y claro */
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 40px 60px;
+  border: 4px solid #691864;
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.2); /* Sombra para destacar */
+}
+
+/* Título */
+h2 {
+  color: #4a0042;
+  text-align: center;
+  font-size: 2em;
+  margin-bottom: 40px;
+}
+
+/* Preguntas */
+.pregunta {
+  margin-bottom: 30px;
+}
+
+.pregunta p {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #222;
+}
+
+/* Opciones */
+.opcion {
+  display: block;
+  margin-left: 20px;
+  font-size: 1.1em;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+/* Botón enviar */
+.enviar {
+  display: block;
+  margin: 30px auto 10px;
+  padding: 12px 30px;
+  background-color: #d533bd;
+  color: white;
+  border: 2px solid #23081f;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.2em;
+  transition: background-color 0.3s;
+}
+
+.enviar:hover {
+  background-color: #7d1576;
+}
+
+/* Resultado */
+#resultado {
+  text-align: center;
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #2a0035;
+  margin-top: 20px;
+}
+
+.opcion.correcta {
+  background-color: #d4edda; /* verde suave */
+  border-left: 4px solid #28a745;
+}
+
+.opcion.incorrecta {
+  background-color: #eed0f8; /* morado suave */
+  border-left: 4px solid #800080;
+}
+
+.opcion.respuesta-correcta {
+  background-color: #c8f7c5;
+  border-left: 4px solid #28a745;
+  font-weight: bold;
+}
